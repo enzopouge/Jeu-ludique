@@ -1,0 +1,42 @@
+========================================
+             REGLES DU JEU
+========================================
+
+BUT DU JEU
+Repondre correctement aux questions
+pour gagner des points. Une mauvaise
+reponse termine la partie.
+
+DEROULEMENT
+- 1 joueur
+- Jusqu'à 12 questions
+- Questions aléatoires
+- Si aucun niveaux choisi mode de jeux par défault = normal
+- 4 reponses possibles (1 a 4)
+- 1 Bonne réponse
+
+MENU PRINCIPAL
+1 - lancer une partie
+2 - de consulter les regles
+3 - de choisir le niveau de difficulte
+
+POINTS
+- Bonne reponse : 100 points
+- Si bonus Double points utilisé et bonne réponse : 200 points
+- Mauvaise reponse : fin de la partie
+
+BONUS (1 utilisation par partie)
+1 - 50-50        : Garde 2 reponses parmis tout les choix
+2 - Sauter question : Passe la question sans gagné de points
+3 - Double point : Le gain des points est doublé
+0 - Aucun bonus
+
+NIVEAUX
+1 - Facile : Question facile niveaux CP/CM1
+2 - Normal : Question normal niveaux 6ème/5ème
+3 - Difficile : Question difficile niveaux 4ème/3ème
+4 - Réaliste : Question de plus en plus compliqué du CP à la classe de 3ème
+
+========================================
+             Bonne chance !
+========================================
